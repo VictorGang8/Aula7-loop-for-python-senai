@@ -1,0 +1,1 @@
+# Aula7-loop-for-python-senai
